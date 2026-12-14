@@ -1,3 +1,7 @@
+/*
+ * Copyright (c) 2026 Dabbiru Rakshith Sai.
+ * All rights reserved.
+ */
 
 #include "engine/Chessboard.h"
 #include "gui/ChessRenderer.h"

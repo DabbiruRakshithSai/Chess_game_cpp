@@ -91,3 +91,11 @@ You may need to modify the compiler and Raylib paths in the configuration to mat
 ## Author
 
 Dabbiru Rakshith Sai
+
+---
+
+## Copyright
+
+Copyright © 2026 Dabbiru Rakshith Sai. All rights reserved.
+
+This project is publicly available for viewing. Reproduction, redistribution or modification requires permission from the author.

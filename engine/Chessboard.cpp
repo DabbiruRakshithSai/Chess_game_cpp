@@ -1,3 +1,8 @@
+/*
+ * Copyright (c) 2026 Dabbiru Rakshith Sai.
+ * All rights reserved.
+ */
+
 #include "ChessBoard.h"
 #include "Piece.h"
 #include "Pawn.h"
@@ -298,19 +303,19 @@ bool ChessBoard::is_check(string colour, int r1, int c1, int r2, int c2)
             if (piece == NULL)
                 continue;
             if (colour == "white" && piece->symbol == "♚")
-                {
-                    bool condition = is_square_attacked(i, j, "black");
-                    if (condition) 
-                        set_message("CHECK!!!\n");
-                    return condition;
-                }
+            {
+                bool condition = is_square_attacked(i, j, "black");
+                if (condition)
+                    set_message("CHECK!!!\n");
+                return condition;
+            }
             if (colour == "black" && piece->symbol == "♔")
-                {
-                    bool condition = is_square_attacked(i, j, "white");
-                    if (condition) 
-                        set_message("CHECK!!!\n");
-                    return condition;
-                }
+            {
+                bool condition = is_square_attacked(i, j, "white");
+                if (condition)
+                    set_message("CHECK!!!\n");
+                return condition;
+            }
         }
     }
     return false;
@@ -460,7 +465,7 @@ void ChessBoard::clear_message()
 
 string ChessBoard::get_piece_color(int row, int col)
 {
-    Piece *piece=PointerBoard[row][col];
+    Piece *piece = PointerBoard[row][col];
     return piece->colour;
 }
 

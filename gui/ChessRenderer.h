@@ -1,3 +1,8 @@
+/*
+ * Copyright (c) 2026 Dabbiru Rakshith Sai.
+ * All rights reserved.
+ */
+
 #pragma once
 #include "raylib.h"
 #include "../engine/ChessBoard.h"
