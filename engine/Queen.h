@@ -1,0 +1,13 @@
+#pragma once
+#include "Piece.h"
+
+class Queen : public Piece
+{
+public:
+    Queen(string colour);
+    bool is_valid_move(int r1, int c1, int r2, int c2, ChessBoard &game);
+    void set_attacking_squares(ChessBoard &game);
+    void set_available_squares(ChessBoard &game);
+    friend bool basic_validation(int r1, int c1, int r2, int c2, ChessBoard &game);
+    friend class ChessBoard;
+};

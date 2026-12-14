@@ -1,0 +1,18 @@
+
+# Compiled executable files
+*.exe
+
+# Build folders
+output/
+build/
+Debug/
+Release/
+
+# Compiled object files
+*.o
+*.obj
+*.pdb
+
+# IDE configuration
+.vscode/
+.vs/
